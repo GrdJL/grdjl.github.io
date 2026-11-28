@@ -20,7 +20,7 @@ Github placeholder for Longfort Consulting website which aims to introduce my wi
 
 ## About the Author
 
-This project was created by GrdJL.
+This project was vibe coded by GrdJL.
 <p align="right"><a href="#readme-top">(Back to top)</a></p>
 
 ---
